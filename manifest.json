@@ -1,0 +1,1 @@
+{"name": "Mon calendrier", "short_name": "Calendrier", "start_url": "./", "display": "standalone", "background_color": "#fff8ee", "theme_color": "#fff8ee", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png"}]}
